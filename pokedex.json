@@ -1,0 +1,84 @@
+{
+    "25": {
+        "nombre": "Pikachu",
+        "tipo": [
+            "Eléctrico"
+        ],
+        "nivel": 5,
+        "habilidad": "Electricidad Estática",
+        "movimientos": [
+            "Impactrueno",
+            "Gruñido",
+            "Onda Trueno",
+            "Ataque Rápido"
+        ],
+        "ataque": 55,
+        "defensa": 40
+    },
+    "133": {
+        "nombre": "Eevee",
+        "tipo": [
+            "Normal"
+        ],
+        "nivel": 5,
+        "habilidad": "Fuga",
+        "movimientos": [
+            "Placaje",
+            "Gruñido",
+            "Ataque Arena",
+            "Refuerzo"
+        ],
+        "ataque": 55,
+        "defensa": 50
+    },
+    "94": {
+        "nombre": "Gengar",
+        "tipo": [
+            "Fantasma",
+            "Veneno"
+        ],
+        "nivel": 30,
+        "habilidad": "Cuerpo Maldito",
+        "movimientos": [
+            "Tinieblas",
+            "Hipnosis",
+            "Comesueños",
+            "Bola Sombra"
+        ],
+        "ataque": 65,
+        "defensa": 60
+    },
+    "143": {
+        "nombre": "Snorlax",
+        "tipo": [
+            "Normal"
+        ],
+        "nivel": 30,
+        "habilidad": "Sebo",
+        "movimientos": [
+            "Golpe Cuerpo",
+            "Descanso",
+            "Ronquido",
+            "Hiperrayo"
+        ],
+        "ataque": 110,
+        "defensa": 65
+    },
+    "149": {
+        "nombre": "Dragonite",
+        "tipo": [
+            "Dragón",
+            "Volador"
+        ],
+        "nivel": 55,
+        "habilidad": "Foco Interno",
+        "movimientos": [
+            "Furia Dragón",
+            "Ala de Acero",
+            "Lanzallamas",
+            "Enfado"
+        ],
+        "ataque": 134,
+        "defensa": 95
+    }
+}
